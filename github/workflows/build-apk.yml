@@ -32,4 +32,5 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: steamos-deck-apk
-          path: build/apk/*.apс
+          path: build/apk/*.apk
+          
